@@ -18,13 +18,14 @@ I'll list types I've given you first. (These apply to all hscript things!)
 |FlxAngle|Helper for angles. Mostly used for converting degrees to radians and vice versa.|
 |FlxTimer|Helps time things. Runs a function on end of time.|
 |FlxTween|Moves things smoothly between positions.|
+|FlxEase|Use with FlxTween, includes functions that help move things differently smooth|
 |FlxG|All of the global shit. Includes save data, which I should really get around to blocking.|
 |Std|Convert types  and shit|
 |StringTools|You can't use it like shown in documentation but you can still use it staticly.|
 |Conductor|What the game uses to keep track of time.|
 |makeRangeArray|Function that makes a range array. Gamers, the 1st param is the max. Be careful!|
 |FNFAssets| What is used to read files. No writing files tho!|
-
+|FlxTrail|What Spirit uses. Lets sprites leave trails.|
 That's all the shared stuff, but now characters & stages/modcharts are seperate.
 These usually aren't utility shit but actual objects.
 Stages/Modcharts
@@ -61,6 +62,11 @@ Stages/Modcharts
 |setDefaultZoom| Function to set default cam zoom.|
 |removeSprite| How you remove sprites.|
 |getHaxeActor|How you get strumline members|
+|health|Current Health. Can be edited.|
+|iconP1|P1's icon.|
+|iconP2| P2's icon.|
+|currentPlayState|The current playstate. Preferred way to get things as you can update in realtime. Check the source for public vars.|
+|PlayState|Static PlayState, includes things like SONG|
 
 
 There are also some functions that need to be defined by you...
