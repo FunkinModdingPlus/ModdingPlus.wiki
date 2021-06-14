@@ -83,7 +83,7 @@ There are also some functions that need to be defined by you...
 |playerOneTurn|~~~|Called when it is player one's turn.|
 |playerOneMiss|~~~|Called when player one misses.|
 |playerOneSing|~~~|Called when player one sings. Note that this doesn't count misses!|
-
+|noteHit|player1, note|Called when a note is hit by the player. player1 says what side it was on and note is the note.|
 
 That is all of the shit for stages and modcharts... Any further info can be found yo damn self. 
 
