@@ -26,6 +26,7 @@ I'll list types I've given you first. (These apply to all hscript things!)
 |makeRangeArray|Function that makes a range array. Gamers, the 1st param is the max. Be careful!|
 |FNFAssets| What is used to read files. No writing files tho!|
 |FlxTrail|What Spirit uses. Lets sprites leave trails.|
+|Character|The Character thingie. No documentation but the source code is there :hueh:|
 
 That's all the shared stuff, but now characters & stages/modcharts are seperate.
 These usually aren't utility shit but actual objects.
