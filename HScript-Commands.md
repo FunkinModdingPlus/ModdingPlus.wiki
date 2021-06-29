@@ -126,6 +126,12 @@ Characters themselves are like FlxSprite. Some important variables:
 |midpointX| 🤷🏻 I don't fucking know i accepted a pr and poof this appeared.|
 |midpointY| Same deal|
 |addOffset| Function that adds offsets. First param anim name, 2nd param x pos, 3rd param y pos.|
+|enemyColor| Color used by default if an enemy. Default red.
+|opponentColor| Color used by enemy in opponent play or duo mode. Default Yellow.|
+|playerColor| Color used by player by default. Default Green.|
+|bfColor| Color used by player 1 in duo mode and opponent play. Default bf blue.|
+|poisonColor| Poison Color used for player 1. Default purple.|
+|poisonColorEnemy| Poison Color used for opponent. Default magenta.|
 
 Those are important ones. All others can be found in the source. 
 
