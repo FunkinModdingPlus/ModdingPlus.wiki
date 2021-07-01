@@ -69,7 +69,7 @@ Stages/Modcharts
 |iconP2| P2's icon.|
 |currentPlayState|The current playstate. Preferred way to get things as you can update in realtime. Check the source for public vars.|
 |PlayState|Static PlayState, includes things like SONG|
-
+|window|[Lib.application.window](https://api.lime.software/lime/ui/Window.html)|
 
 There are also some functions that need to be defined by you...
 |Function|params|Description|
